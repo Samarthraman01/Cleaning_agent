@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+twilio
+SQLAlchemy
+apscheduler
+python-dotenv
+python-dateutil
+pytz
+itsdangerous
+passlib
+python-multipart
